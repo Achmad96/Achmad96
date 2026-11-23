@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Achmad Raihan</h1>
-<h3 align="center">A passionate software developer from Surabaya, Indonesia</h3>
+<h3 align="center">A passionate Software and Machine Learning from Surabaya, Indonesia</h3>
 
 - 👨‍💻 All of my projects are available at [https://achmad-portfolio.vercel.app/](https://achmad-portfolio.vercel.app/)
 
