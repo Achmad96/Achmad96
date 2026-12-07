@@ -1,0 +1,28 @@
+{
+  "board": [
+    [
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      ""
+    ]
+  ],
+  "status": "playing",
+  "stats": {
+    "games_played": 0,
+    "ai_wins": 0,
+    "draws": 0,
+    "human_wins": 0
+  },
+  "last_event": "Arena ready! Click any empty square below to challenge my Minimax AI.",
+  "history": []
+}
