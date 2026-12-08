@@ -1,28 +1,68 @@
 {
   "board": [
     [
-      "",
-      "",
-      ""
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     [
-      "",
-      "",
-      ""
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     [
-      "",
-      "",
-      ""
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ]
   ],
   "status": "playing",
+  "move_count": 0,
+  "last_move": null,
+  "winning_cells": [],
   "stats": {
-    "games_played": 0,
+    "human_wins": 0,
     "ai_wins": 0,
-    "draws": 0,
-    "human_wins": 0
+    "draws": 0
   },
-  "last_event": "Arena ready! Click any empty square below to challenge my Minimax AI.",
-  "history": []
+  "last_event": "Ready \u2014 pick a column (1\u20137) to start."
 }

@@ -1,4 +1,4 @@
-name: Minimax AI Arena
+name: Connect 4 AI
 
 on:
   issues:
@@ -9,12 +9,12 @@ permissions:
   issues: write
 
 concurrency:
-  group: minimax-arena
+  group: connect4-game
   cancel-in-progress: false
 
 jobs:
-  play:
-    if: startsWith(github.event.issue.title, 'game|')
+  move:
+    if: startsWith(github.event.issue.title, 'c4|')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -25,23 +25,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Process move with Minimax AI
+      - name: Run Connect 4 Alpha-Beta AI
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_ACTOR: ${{ github.event.issue.user.login }}
         run: |
-          python scripts/minimax_game.py \
+          python scripts/connect4.py \
             --command "$ISSUE_TITLE" \
             --actor "$ISSUE_ACTOR" \
-            --reply-file /tmp/arena_reply.txt
+            --reply-file /tmp/c4_reply.txt
 
       - name: Commit updated board
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md game_state.json
+          git add README.md game_state.json assets/connect4.svg
           if ! git diff --cached --quiet; then
-            git commit -m "🎮 Update Minimax Arena board"
+            git commit -m "Update Connect 4 board"
             git push
           fi
 
@@ -50,8 +50,8 @@ jobs:
         with:
           script: |
             const fs = require('fs');
-            const body = fs.readFileSync('/tmp/arena_reply.txt', 'utf8').trim()
-              || 'Board updated! Check the profile README.';
+            const body = fs.readFileSync('/tmp/c4_reply.txt', 'utf8').trim()
+              || 'Board updated.';
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,
