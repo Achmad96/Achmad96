@@ -24,9 +24,9 @@ More work—including [toddler-nutrition-analysis](https://github.com/Achmad96/t
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,kotlin,cpp,php,lua,pytorch,tensorflow,sklearn,opencv,django,spring,nodejs,express,nestjs,react,nextjs,tailwind,vite,postgres,mysql,sqlite,redis,supabase,prisma,docker,maven,vercel,neovim,git&perline=16&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,kotlin,cpp,php,lua,pytorch,tensorflow,sklearn,opencv,django,spring,nodejs,express,nestjs,react,nextjs,tailwind,vite,postgres,mysql,sqlite,redis,supabase,prisma,docker,maven,vercel,neovim,git&perline=16&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,java,kotlin,cpp,php,lua,pytorch,tensorflow,sklearn,opencv,django,spring,nodejs,express,nestjs,react,nextjs,tailwind,vite,postgres,mysql,sqlite,redis,supabase,prisma,docker,maven,vercel,neovim,git&perline=16&theme=dark" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Ckotlin%2Ccpp%2Cphp%2Clua%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cdjango%2Cspring%2Cnodejs%2Cexpress%2Cnestjs%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cpostgres%2Cmysql%2Csqlite%2Credis%2Csupabase%2Cprisma%2Cdocker%2Cmaven%2Cvercel%2Cneovim%2Cgit&perline=16&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Ckotlin%2Ccpp%2Cphp%2Clua%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cdjango%2Cspring%2Cnodejs%2Cexpress%2Cnestjs%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cpostgres%2Cmysql%2Csqlite%2Credis%2Csupabase%2Cprisma%2Cdocker%2Cmaven%2Cvercel%2Cneovim%2Cgit&perline=16&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Ckotlin%2Ccpp%2Cphp%2Clua%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cdjango%2Cspring%2Cnodejs%2Cexpress%2Cnestjs%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cpostgres%2Cmysql%2Csqlite%2Credis%2Csupabase%2Cprisma%2Cdocker%2Cmaven%2Cvercel%2Cneovim%2Cgit&perline=16&theme=dark" alt="Tech Stack" />
   </picture>
 </p>
 
