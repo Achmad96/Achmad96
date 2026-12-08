@@ -48,21 +48,24 @@
     [
       0,
       0,
-      0,
-      0,
+      1,
+      2,
       0,
       0,
       0
     ]
   ],
   "status": "playing",
-  "move_count": 0,
-  "last_move": null,
+  "move_count": 2,
+  "last_move": [
+    5,
+    3
+  ],
   "winning_cells": [],
   "stats": {
     "human_wins": 0,
     "ai_wins": 0,
     "draws": 0
   },
-  "last_event": "Ready \u2014 pick a column (1\u20137) to start."
+  "last_event": "@Achmad96 played col 3 \u2192 AI replied col 4 (630 nodes evaluated)."
 }

@@ -15,11 +15,11 @@ Pick a column (`1`–`7`) and submit the pre-filled issue to drop a piece. GitHu
 
 <div align="center">
 
-<img src="./assets/connect4.svg" alt="Connect 4 board" width="440" />
+<img src="./assets/connect4.svg?v=2" alt="Connect 4 board" width="440" />
 
 Drop column: &nbsp; [**1**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C1&body=Dropping+a+disc+in+column+1.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**2**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C2&body=Dropping+a+disc+in+column+2.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**3**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C3&body=Dropping+a+disc+in+column+3.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**4**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C4&body=Dropping+a+disc+in+column+4.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**5**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C5&body=Dropping+a+disc+in+column+5.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**6**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C6&body=Dropping+a+disc+in+column+6.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**7**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C7&body=Dropping+a+disc+in+column+7.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;&nbsp;|&nbsp;&nbsp; [New game](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Creset&body=Resetting+the+Connect+4+board+for+a+new+game.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+to+start+fresh.)
 
-<sub>Ready — pick a column (1–7) to start. &nbsp;·&nbsp; Record: 0 you / 0 AI / 0 draws</sub>
+<sub>@Achmad96 played col 3 → AI replied col 4 (630 nodes evaluated). &nbsp;·&nbsp; Record: 0 you / 0 AI / 0 draws</sub>
 
 </div>
 
