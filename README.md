@@ -22,11 +22,13 @@ More work—including [toddler-nutrition-analysis](https://github.com/Achmad96/t
 
 ### Tech Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,django,spring,nodejs,nestjs,postgres,mysql,mongodb,supabase,prisma,ts,react,nextjs,tailwind,cpp,java,kotlin,docker,linux,aws,git&perline=12&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,django,spring,nodejs,nestjs,postgres,mysql,mongodb,supabase,prisma,ts,react,nextjs,tailwind,cpp,java,kotlin,docker,linux,aws,git&perline=12&theme=light" />
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,django,spring,nodejs,nestjs,postgres,mysql,mongodb,supabase,prisma,ts,react,nextjs,tailwind,cpp,java,kotlin,docker,linux,aws,git&perline=12&theme=dark" alt="Tech Stack" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,kotlin,cpp,php,lua,pytorch,tensorflow,sklearn,opencv,django,spring,nodejs,express,nestjs,react,nextjs,tailwind,vite,postgres,mysql,sqlite,redis,supabase,prisma,docker,maven,vercel,neovim,git&perline=16&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,kotlin,cpp,php,lua,pytorch,tensorflow,sklearn,opencv,django,spring,nodejs,express,nestjs,react,nextjs,tailwind,vite,postgres,mysql,sqlite,redis,supabase,prisma,docker,maven,vercel,neovim,git&perline=16&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py,ts,js,java,kotlin,cpp,php,lua,pytorch,tensorflow,sklearn,opencv,django,spring,nodejs,express,nestjs,react,nextjs,tailwind,vite,postgres,mysql,sqlite,redis,supabase,prisma,docker,maven,vercel,neovim,git&perline=16&theme=dark" alt="Tech Stack" />
+  </picture>
+</p>
 
 ---
 
