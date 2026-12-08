@@ -25,7 +25,9 @@
   <circle cx="414" cy="144" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
   <circle cx="54" cy="204" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
   <circle cx="114" cy="204" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
-  <circle cx="174" cy="204" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
+  <circle cx="174" cy="204" r="21" fill="#F59E0B" />
+  <circle cx="174" cy="204" r="16" fill="none" stroke="#FCD34D" stroke-width="1.5" opacity="0.65" />
+  <circle cx="174" cy="204" r="23" fill="none" stroke="#E4E4E7" stroke-width="1.6" stroke-dasharray="4 3" />
   <circle cx="234" cy="204" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
   <circle cx="294" cy="204" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
   <circle cx="354" cy="204" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
@@ -34,7 +36,6 @@
   <circle cx="114" cy="264" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
   <circle cx="174" cy="264" r="21" fill="#F59E0B" />
   <circle cx="174" cy="264" r="16" fill="none" stroke="#FCD34D" stroke-width="1.5" opacity="0.65" />
-  <circle cx="174" cy="264" r="23" fill="none" stroke="#E4E4E7" stroke-width="1.6" stroke-dasharray="4 3" />
   <circle cx="234" cy="264" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
   <circle cx="294" cy="264" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
   <circle cx="354" cy="264" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
@@ -54,7 +55,8 @@
   <circle cx="234" cy="384" r="21" fill="#F59E0B" />
   <circle cx="234" cy="384" r="16" fill="none" stroke="#FCD34D" stroke-width="1.5" opacity="0.65" />
   <circle cx="294" cy="384" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
-  <circle cx="354" cy="384" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
+  <circle cx="354" cy="384" r="21" fill="#14B8A6" />
+  <circle cx="354" cy="384" r="16" fill="none" stroke="#2DD4BF" stroke-width="1.5" opacity="0.65" />
   <circle cx="414" cy="384" r="21" fill="#191D26" stroke="#262B36" stroke-width="1.2" />
   <text x="54" y="438" text-anchor="middle" fill="#A1A1AA" font-size="12" font-weight="600" class="label">1</text>
   <text x="114" y="438" text-anchor="middle" fill="#A1A1AA" font-size="12" font-weight="600" class="label">2</text>

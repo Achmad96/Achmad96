@@ -21,7 +21,7 @@
     [
       0,
       0,
-      0,
+      2,
       0,
       0,
       0,
@@ -51,14 +51,14 @@
       1,
       2,
       0,
-      0,
+      1,
       0
     ]
   ],
   "status": "playing",
-  "move_count": 4,
+  "move_count": 6,
   "last_move": [
-    3,
+    2,
     2
   ],
   "winning_cells": [],
@@ -67,5 +67,5 @@
     "ai_wins": 0,
     "draws": 0
   },
-  "last_event": "@Achmad96 played col 3 \u2192 AI replied col 3 (978 nodes evaluated)."
+  "last_event": "@Achmad96 played col 6 \u2192 AI replied col 3 (859 nodes evaluated)."
 }
