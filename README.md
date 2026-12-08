@@ -7,37 +7,6 @@ I work on deep learning, computer vision, and the web and mobile systems that ru
 
 ---
 
-### Connect 4 vs. Alpha-Beta AI
-
-Pick a column (`1`–`7`) and submit the pre-filled issue to drop a piece. GitHub Actions runs [`scripts/connect4.py`](./scripts/connect4.py) (depth-5 alpha-beta pruning) and updates the board.
-
-<!-- GAME_START -->
-
-<div align="center">
-
-<img src="./assets/connect4.svg?v=6" alt="Connect 4 board" width="440" />
-
-Drop column: &nbsp; [**1**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C1&body=Dropping+a+disc+in+column+1.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**2**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C2&body=Dropping+a+disc+in+column+2.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**3**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C3&body=Dropping+a+disc+in+column+3.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**4**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C4&body=Dropping+a+disc+in+column+4.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**5**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C5&body=Dropping+a+disc+in+column+5.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**6**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C6&body=Dropping+a+disc+in+column+6.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;·&nbsp; [**7**](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Cdrop%7C7&body=Dropping+a+disc+in+column+7.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+%E2%80%94+GitHub+Actions+will+compute+the+AI+reply+and+update+the+board.) &nbsp;&nbsp;|&nbsp;&nbsp; [New game](https://github.com/Achmad96/Achmad96/issues/new?title=c4%7Creset&body=Resetting+the+Connect+4+board+for+a+new+game.%0A%0AClick+%2A%2ACreate%2A%2A+%2F+%2A%2ASubmit+new+issue%2A%2A+to+start+fresh.)
-
-<sub>@Achmad96 played col 6 → AI replied col 3 (859 nodes evaluated). &nbsp;·&nbsp; Record: 0 you / 0 AI / 0 draws</sub>
-
-</div>
-
-<!-- GAME_END -->
-
----
-
-### Experience
-
-- **Technical Programmer Intern**, PT Jasa Web Indonesia *(Jan – May 2026)*  
-  Trained a supervised deep learning anomaly detector for financial transactions (98% held-out accuracy), built a synthetic transaction generator with NVIDIA NeMo Data Designer to address class imbalance, and built diffusion-based image editing tooling.
-- **AI Engineer Intern**, Captiveau *(Jan – Apr 2026)*  
-  Built a multi-object player and ball tracking pipeline for broadcast sports video (85% tracking accuracy), extracted 2D spatial telemetry (~30% less manual tagging), and generated automated tactical summaries under 5s latency.
-- **Software Engineer**, Freelance *(May – Dec 2025)*  
-  Shipped 3 full-stack web apps and live analytics dashboards over 10,000+ row datasets, reducing average page load times by ~20%.
-
----
-
 ### Selected Work
 
 - **[jimamet](https://github.com/Achmad96/jimamet)** — Multimodal nutrition platform pairing real-time Ultralytics YOLO food detection with Hybrid RAG (`pgvector` + TF-IDF) across Django ASGI, Next.js, and Expo.
@@ -51,9 +20,35 @@ More work—including [toddler-nutrition-analysis](https://github.com/Achmad96/t
 
 ---
 
-### Stack
+### Tech Stack
 
-**ML & Vision:** Python, PyTorch, Ultralytics YOLO, NVIDIA NeMo, OpenCV, Scikit-Learn, Pandas, NumPy  
-**Backend & Data:** Django / DRF / Channels, Spring Boot, Node.js, NestJS, PostgreSQL (`pgvector`, PostGIS), MySQL, Supabase, Prisma  
-**Frontend & Mobile:** TypeScript, React, Next.js, React Native (Expo), Tailwind CSS  
-**Systems & Infra:** C++, Java, Kotlin, Docker, Linux, AWS, Git
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,django,spring,nodejs,nestjs,postgres,mysql,mongodb,supabase,prisma,ts,react,nextjs,tailwind,cpp,java,kotlin,docker,linux,aws,git&perline=12&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,django,spring,nodejs,nestjs,postgres,mysql,mongodb,supabase,prisma,ts,react,nextjs,tailwind,cpp,java,kotlin,docker,linux,aws,git&perline=12&theme=light" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,django,spring,nodejs,nestjs,postgres,mysql,mongodb,supabase,prisma,ts,react,nextjs,tailwind,cpp,java,kotlin,docker,linux,aws,git&perline=12&theme=dark" alt="Tech Stack" />
+</picture>
+
+---
+
+### Statistics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Achmad96&show_icons=true&theme=github_dark&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Achmad96&show_icons=true&theme=default&hide_border=true" />
+    <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Achmad96&show_icons=true&theme=github_dark&hide_border=true" alt="Achmad Raihan GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Achmad96&layout=compact&theme=github_dark&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Achmad96&layout=compact&theme=default&hide_border=true" />
+    <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Achmad96&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Achmad96&theme=github-dark-blue&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Achmad96&theme=default&hide_border=true" />
+    <img height="165" src="https://streak-stats.demolab.com/?user=Achmad96&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  </picture>
+</p>
