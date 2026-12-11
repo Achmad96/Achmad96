@@ -34,4 +34,7 @@
 <img src="assets/profile/stack-frontend.svg" width="34.66%" alt="Web &amp; Mobile: Next.js, React 19, React Native, Expo, Tailwind CSS, Vite."><img src="assets/profile/stack-languages.svg" width="33.68%" alt="Languages: Python, TypeScript, JavaScript, Java, Kotlin, C++, PHP, Lua."><img src="assets/profile/stack-tooling.svg" width="31.64%" alt="Infra &amp; Tooling: Docker, Supabase, Prisma, Maven, Vercel, Neovim, Git.">
 </p>
 
+<h3>Activity</h3>
+<a href="https://github.com/Achmad96"><img src="assets/profile/activity-snake.svg" width="100%" alt="The past year of GitHub contributions (236 total) drawn as a grid with one square per day, and a snake that eats every active square from faintest to busiest."></a>
+
 <sub>Public repositories (44 total). Numbers as of 2026-12-11, refreshed daily via GitHub Actions. · <a href="https://achmad-portfolio.vercel.app">Portfolio</a></sub>

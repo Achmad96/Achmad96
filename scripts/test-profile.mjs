@@ -129,7 +129,7 @@ for (const rel of ["assets/profile/banner.svg", ...content.topics.map((t) => `as
 }
 ok("banner and focus tiles have valid monotonic timelines and respect prefers-reduced-motion");
 
-/* 8. Every project, highlight, topic, and stack tile renders its complete text */
+/* 8. Every project, highlight, topic, stack, and activity tile renders its complete text */
 for (const t of content.topics) {
   const tx = textOf(`assets/profile/topic-${t.key}.svg`);
   for (const part of [t.title, t.q, t.how]) assert.ok(tx.includes(squash(part)), `topic-${t.key}.svg missing "${part}"`);
@@ -151,7 +151,12 @@ for (const st of content.stack) {
   assert.ok(tx.includes(squash(st.summary)), `stack-${st.key}.svg missing summary`);
   for (const item of st.items) assert.ok(tx.includes(squash(item)), `stack-${st.key}.svg missing item "${item}"`);
 }
-ok("every topic, highlight, project, and stack tile renders its complete copy");
+{
+  const snake = rendered.get("assets/profile/activity-snake.svg");
+  assert.ok(snake && snake.includes("<animateMotion"), "activity-snake.svg missing <animateMotion>");
+  assert.ok(textOf("assets/profile/activity-snake.svg").includes(squash(`${data.contributions.total.toLocaleString("en-US")} contributions`)), "activity-snake.svg missing contribution count");
+}
+ok("every topic, highlight, project, stack, and activity snake tile renders its complete copy");
 
 /* 9. validate() rejects malformed data */
 {
@@ -167,6 +172,10 @@ ok("every topic, highlight, project, and stack tile renders its complete copy");
     (d) => { d.own.jimamet.stars = 1.5; },
     (d) => { d.own.jimamet.forks = -2; },
     (d) => { delete d.own.geotera; },
+    (d) => { delete d.contributions; },
+    (d) => { d.contributions.total = -1; },
+    (d) => { d.contributions.levels = "012"; },
+    (d) => { d.contributions.levels = "9".repeat(365); },
   ];
   cases.forEach((mutate, i) => {
     const d = clone();
@@ -178,11 +187,23 @@ ok("every topic, highlight, project, and stack tile renders its complete copy");
 ok("validate() rejects malformed data");
 
 /* 10. refresh() and CLI atomic write behavior */
-const json = (body, okay = true) => ({ ok: okay, status: okay ? 200 : 500, json: async () => body });
-const goodFetch = async (url) =>
-  /\/users\//.test(url)
-    ? json({ public_repos: 45, followers: 30 })
-    : json({ stargazers_count: 5, forks_count: 1, language: "Python" });
+const json = (body, okay = true) => ({ ok: okay, status: okay ? 200 : 500, json: async () => body, text: async () => String(body) });
+const stubContribHtml = (() => {
+  const cells = [];
+  const base = new Date("2025-05-06T00:00:00Z");
+  for (let i = 0; i < 365; i++) {
+    const d = new Date(base);
+    d.setUTCDate(base.getUTCDate() + i);
+    const iso = d.toISOString().slice(0, 10);
+    cells.push(`<td class="ContributionCalendar-day" data-date="${iso}" data-level="${i % 5}"></td>`);
+  }
+  return `<h2>123 contributions in the last year</h2><table>${cells.join("")}</table>`;
+})();
+const goodFetch = async (url) => {
+  if (/\/contributions$/.test(url)) return { ok: true, status: 200, text: async () => stubContribHtml };
+  if (/\/users\//.test(url)) return json({ public_repos: 45, followers: 30 });
+  return json({ stargazers_count: 5, forks_count: 1, language: "Python" });
+};
 
 {
   const d = await refresh(goodFetch, "tok", content, new Date("2026-05-06T07:08:09Z"));
@@ -190,6 +211,8 @@ const goodFetch = async (url) =>
   assert.equal(d.profile.publicRepos, 45);
   assert.equal(d.own.jimamet.stars, 5);
   assert.equal(d.own.jimamet.language, "Python");
+  assert.equal(d.contributions.total, 123);
+  assert.equal(d.contributions.levels.length, 365);
 }
 ok("refresh() returns valid data from a stub fetch");
 

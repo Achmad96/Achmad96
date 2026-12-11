@@ -118,6 +118,7 @@ export const content = {
     focus: "Engineering Focus",
     projects: "Selected Projects",
     stack: "Engineering Stack",
+    activity: "Activity",
   },
   question: "How do machine learning models become reliable software in people's hands?",
 
