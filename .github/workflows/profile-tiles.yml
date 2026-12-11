@@ -1,0 +1,46 @@
+name: Refresh profile tiles
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # daily at 02:17 UTC (09:17 WIB)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-tiles
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch live GitHub stats and rebuild tiles
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/build-profile.mjs --refresh
+      - name: Run offline profile checks
+        run: node scripts/test-profile.mjs
+      - name: Commit and push updated profile
+        env:
+          GH_PUSH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/profile scripts/profile-data.json
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "chore: refresh profile tiles"
+          PUSH_URL="https://x-access-token:${GH_PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push "$PUSH_URL" "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
+            echo "push attempt $attempt failed; retrying in $((attempt * 5))s"; sleep $((attempt * 5))
+          done
+          echo "ERROR: failed to push after 3 attempts"; exit 1

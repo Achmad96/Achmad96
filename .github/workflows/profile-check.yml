@@ -1,0 +1,29 @@
+name: Check profile files
+
+# Runs the offline test suite on every push to main and pull request so a hand-edited README,
+# missing SVG, or broken generator is caught immediately.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify committed README and SVG tiles match generator
+        run: node scripts/test-profile.mjs

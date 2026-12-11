@@ -1,0 +1,49 @@
+{
+  "asOf": "2026-12-11",
+  "profile": {
+    "publicRepos": 44,
+    "followers": 27
+  },
+  "own": {
+    "jimamet": {
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript"
+    },
+    "nongki": {
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript"
+    },
+    "AeroStride": {
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript"
+    },
+    "DRIVER-DROWSINESS-DETECTION-YOLOV11": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Jupyter Notebook"
+    },
+    "anomaly-fraud-detection": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Jupyter Notebook"
+    },
+    "synthetic-fraud-detection-dataset": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Jupyter Notebook"
+    },
+    "industrial_animation_movie_analysis": {
+      "stars": 2,
+      "forks": 0,
+      "language": "Jupyter Notebook"
+    },
+    "geotera": {
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript"
+    }
+  }
+}

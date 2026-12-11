@@ -1,0 +1,2 @@
+# Keep generated SVG, JSON, JS, and README files on LF line endings across OSes
+* text=auto eol=lf

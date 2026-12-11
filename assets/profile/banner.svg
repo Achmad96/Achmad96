@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 576" width="1280" height="576"><title>Achmad Raihan. I build deep learning and computer vision models, and the web and mobile systems that ship them. Illustration of an ML-to-production loop: data streams in, deep learning models detect signals, Hybrid RAG retrieves context, and web and mobile systems ship responses.</title><style>text{font-family:"Bricolage Grotesque","Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}.m{font-family:ui-monospace,"SF Mono","Cascadia Mono",Consolas,monospace}.fillc{fill:currentColor;stroke:none}.cn{fill:none;stroke:#f5b841;opacity:.055}
+.cond{fill:none;stroke:#64748b;stroke-width:1.8;stroke-dasharray:6 6;stroke-opacity:.65}
+.fb{fill:none;stroke:#f5b841;stroke-width:1.5;stroke-dasharray:5 6;stroke-opacity:.42}
+.st{stroke-opacity:.28}.st2,.st4{stroke-opacity:.75}
+.on,.cap,.yr,.pk,.scan,.ind{opacity:0}
+.p2,.y1,.bbox,.rays,.shipcard{opacity:1}
+@media (prefers-reduced-motion:no-preference){.p1{animation:p1 24s linear infinite}.p2{animation:p2 24s linear infinite}.p3{animation:p3 24s linear infinite}.p4{animation:p4 24s linear infinite}.y1{animation:y1 24s linear infinite}.y2{animation:y2 24s linear infinite}.st1{animation:g1 24s linear infinite}.st2{animation:g2 24s linear infinite}.st3{animation:g3 24s linear infinite}.st4{animation:g4 24s linear infinite}.pk1{animation:pk1 24s linear infinite}.pk2{animation:pk2 24s linear infinite}.pk3{animation:pk3 24s linear infinite}.scan{animation:scan 24s ease-in-out infinite}.bbox{animation:bbox 24s linear infinite}.rays{animation:rays 24s linear infinite}.shipcard{animation:shipcard 24s linear infinite}.cond{animation:cond 1.6s linear infinite}.fb{animation:fb 2.4s linear infinite}}
+@keyframes p1{0%{opacity:0}0.8%{opacity:1}11.2%{opacity:1}12%{opacity:0}50%{opacity:0}50.8%{opacity:1}61.2%{opacity:1}62%{opacity:0}100%{opacity:0}}@keyframes p2{0%{opacity:0}12%{opacity:0}12.8%{opacity:1}24.2%{opacity:1}25%{opacity:0}62%{opacity:0}62.8%{opacity:1}74.2%{opacity:1}75%{opacity:0}100%{opacity:0}}@keyframes p3{0%{opacity:0}25%{opacity:0}25.8%{opacity:1}36.2%{opacity:1}37%{opacity:0}75%{opacity:0}75.8%{opacity:1}86.2%{opacity:1}87%{opacity:0}100%{opacity:0}}@keyframes p4{0%{opacity:0}37%{opacity:0}37.8%{opacity:1}49.2%{opacity:1}50%{opacity:0}87%{opacity:0}87.8%{opacity:1}99.2%{opacity:1}100%{opacity:0}}@keyframes y1{0%{opacity:0}0.8%{opacity:1}49.2%{opacity:1}50%{opacity:0}100%{opacity:0}}@keyframes y2{0%{opacity:0}50%{opacity:0}50.8%{opacity:1}99.2%{opacity:1}100%{opacity:0}}@keyframes g1{0%{stroke-opacity:0.16}1%{stroke-opacity:0.95}11%{stroke-opacity:0.95}12%{stroke-opacity:0.16}50%{stroke-opacity:0.16}51%{stroke-opacity:0.95}61%{stroke-opacity:0.95}62%{stroke-opacity:0.16}100%{stroke-opacity:0.16}}@keyframes g2{0%{stroke-opacity:0.16}12%{stroke-opacity:0.16}13%{stroke-opacity:0.95}24%{stroke-opacity:0.95}25%{stroke-opacity:0.16}62%{stroke-opacity:0.16}63%{stroke-opacity:0.95}74%{stroke-opacity:0.95}75%{stroke-opacity:0.16}100%{stroke-opacity:0.16}}@keyframes g3{0%{stroke-opacity:0.16}25%{stroke-opacity:0.16}26%{stroke-opacity:0.95}36%{stroke-opacity:0.95}37%{stroke-opacity:0.16}75%{stroke-opacity:0.16}76%{stroke-opacity:0.95}86%{stroke-opacity:0.95}87%{stroke-opacity:0.16}100%{stroke-opacity:0.16}}@keyframes g4{0%{stroke-opacity:0.16}37%{stroke-opacity:0.16}38%{stroke-opacity:0.95}49%{stroke-opacity:0.95}50%{stroke-opacity:0.16}87%{stroke-opacity:0.16}88%{stroke-opacity:0.95}99%{stroke-opacity:0.95}100%{stroke-opacity:0.16}}@keyframes pk1{0%{opacity:0;transform:translateX(0)}9%{opacity:0;transform:translateX(0)}9.75%{opacity:1;transform:translateX(9.0px)}13.25%{opacity:1;transform:translateX(51.0px)}14%{opacity:0;transform:translateX(60px)}59%{opacity:0;transform:translateX(0)}59.75%{opacity:1;transform:translateX(9.0px)}63.25%{opacity:1;transform:translateX(51.0px)}64%{opacity:0;transform:translateX(60px)}100%{opacity:0;transform:translateX(60px)}}@keyframes pk2{0%{opacity:0;transform:translateX(0)}22%{opacity:0;transform:translateX(0)}22.75%{opacity:1;transform:translateX(9.0px)}26.25%{opacity:1;transform:translateX(51.0px)}27%{opacity:0;transform:translateX(60px)}72%{opacity:0;transform:translateX(0)}72.75%{opacity:1;transform:translateX(9.0px)}76.25%{opacity:1;transform:translateX(51.0px)}77%{opacity:0;transform:translateX(60px)}100%{opacity:0;transform:translateX(60px)}}@keyframes pk3{0%{opacity:0;transform:translateX(0)}34%{opacity:0;transform:translateX(0)}34.75%{opacity:1;transform:translateX(9.0px)}38.25%{opacity:1;transform:translateX(51.0px)}39%{opacity:0;transform:translateX(60px)}84%{opacity:0;transform:translateX(0)}84.75%{opacity:1;transform:translateX(9.0px)}88.25%{opacity:1;transform:translateX(51.0px)}89%{opacity:0;transform:translateX(60px)}100%{opacity:0;transform:translateX(60px)}}@keyframes scan{0%{opacity:0;transform:translateY(0)}12%{opacity:0;transform:translateY(0)}14%{opacity:.9;transform:translateY(10px)}22%{opacity:.9;transform:translateY(112px)}25%{opacity:0;transform:translateY(116px)}62%{opacity:0;transform:translateY(0)}64%{opacity:.9;transform:translateY(10px)}72%{opacity:.9;transform:translateY(112px)}75%{opacity:0;transform:translateY(116px)}100%{opacity:0;transform:translateY(116px)}}@keyframes bbox{0%{opacity:0}15%{opacity:0}16.2%{opacity:1}46.8%{opacity:1}48%{opacity:0}65%{opacity:0}66.2%{opacity:1}96.8%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes rays{0%{opacity:0}26%{opacity:0}27.2%{opacity:1}46.8%{opacity:1}48%{opacity:0}76%{opacity:0}77.2%{opacity:1}96.8%{opacity:1}98%{opacity:0}100%{opacity:0}}@keyframes shipcard{0%{opacity:0}38%{opacity:0}39%{opacity:1}48.5%{opacity:1}49.5%{opacity:0}88%{opacity:0}89%{opacity:1}98.5%{opacity:1}99.5%{opacity:0}100%{opacity:0}}@keyframes cond{to{stroke-dashoffset:-24}}@keyframes fb{to{stroke-dashoffset:28}}</style><defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d1e2e"/><stop offset=".75" stop-color="#0f111a"/></linearGradient></defs><defs>
+<clipPath id="br"><rect width="1280" height="576" rx="28"/></clipPath>
+<pattern id="bd" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="1" fill="#f4f1ea" opacity=".08"/></pattern>
+<radialGradient id="bh" cx=".84" cy=".06" r="1.05"><stop offset="0" stop-color="#221f35"/><stop offset=".48" stop-color="#11131d"/><stop offset="1" stop-color="#090a0f"/></radialGradient>
+<radialGradient id="ag" cx=".18" cy=".28" r=".55"><stop offset="0" stop-color="#f5b841" stop-opacity=".11"/><stop offset="1" stop-color="#f5b841" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#br)">
+<rect width="1280" height="576" fill="url(#bh)"/>
+<rect width="1280" height="576" fill="url(#ag)"/>
+<rect width="1280" height="576" fill="url(#bd)"/>
+<ellipse class="cn" cx="1050" cy="110" rx="110" ry="48" transform="rotate(-14 1050 110)"/><ellipse class="cn" cx="1050" cy="110" rx="178" ry="82" transform="rotate(-14 1050 110)"/><ellipse class="cn" cx="1050" cy="110" rx="246" ry="116" transform="rotate(-14 1050 110)"/><ellipse class="cn" cx="1050" cy="110" rx="314" ry="150" transform="rotate(-14 1050 110)"/><ellipse class="cn" cx="1050" cy="110" rx="382" ry="184" transform="rotate(-14 1050 110)"/>
+<line x1="64" y1="264" x2="1216" y2="264" stroke="#f4f1ea" stroke-opacity=".07"/>
+
+<path class="cond" d="M298 388H368M608 388H678M918 388H988"/>
+<path d="M360 383l8 5-8 5M670 383l8 5-8 5M980 383l8 5-8 5" fill="none" stroke="#64748b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="302" cy="388" r="5" fill="#f5b841" class="pk pk1"/>
+<circle cx="612" cy="388" r="5" fill="#c4b5fd" class="pk pk2"/>
+<circle cx="922" cy="388" r="5" fill="#34d399" class="pk pk3"/>
+<!-- Feedback loop returning from Ship back to Ingest -->
+<path class="fb" d="M1102 484v18a12 12 0 0 1-12 12H193a12 12 0 0 1-12-12v-16"/>
+<path d="M176 492l5-7 5 7" fill="none" stroke="#f5b841" stroke-opacity=".55" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+<g transform="translate(64 292)">
+  <rect width="234" height="192" rx="20" fill="#121520" stroke="#94a3b8" stroke-width="1.6" class="st st1"/>
+  <text x="18" y="30" class="m" font-size="13" font-weight="600" letter-spacing="1" fill="#a8b3c7">01 · INGEST</text>
+  <circle cx="212" cy="25" r="4" fill="#94a3b8" class="ind p1"/>
+  <!-- Stream rows -->
+  <rect x="18" y="48" width="198" height="36" rx="10" fill="#191d2c" stroke="#2c334a"/>
+  <circle cx="36" cy="66" r="7" fill="none" stroke="#94a3b8" stroke-width="1.8"/>
+  <circle cx="36" cy="66" r="2.5" fill="#f5b841"/>
+  <text x="52" y="70" class="m" font-size="12.5" fill="#d8d4cb">camera.frame</text>
+  <rect x="166" y="61" width="38" height="10" rx="5" fill="#94a3b8" fill-opacity=".28"/>
+  <rect x="166" y="61" width="26" height="10" rx="5" fill="#f5b841" class="bar1"/>
+
+  <rect x="18" y="94" width="198" height="36" rx="10" fill="#191d2c" stroke="#2c334a"/>
+  <path d="M29 116l5-8 5 4 6-10" fill="none" stroke="#c4b5fd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="52" y="116" class="m" font-size="12.5" fill="#d8d4cb">events.stream</text>
+  <rect x="166" y="107" width="38" height="10" rx="5" fill="#94a3b8" fill-opacity=".28"/>
+  <rect x="166" y="107" width="32" height="10" rx="5" fill="#c4b5fd" class="bar2"/>
+
+  <rect x="18" y="140" width="198" height="34" rx="10" fill="#191d2c" stroke="#2c334a"/>
+  <circle cx="36" cy="157" r="4" fill="#34d399"/>
+  <circle cx="36" cy="157" r="8" fill="none" stroke="#34d399" stroke-opacity=".45"/>
+  <text x="52" y="161" class="m" font-size="12.5" fill="#d8d4cb">gps.sqlite.wal</text>
+</g>
+<g transform="translate(368 292)">
+  <rect width="240" height="192" rx="20" fill="#121520" stroke="#f5b841" stroke-width="1.6" class="st st2"/>
+  <text x="18" y="30" class="m" font-size="13" font-weight="600" letter-spacing="1" fill="#f5b841">02 · DETECT</text>
+  <text x="222" y="30" text-anchor="end" class="m" font-size="12" fill="#9e998f">YOLO</text>
+  <!-- Vision viewport -->
+  <rect x="18" y="46" width="204" height="128" rx="12" fill="#0b0d14" stroke="#292d3e"/>
+  <!-- Subtle scene shapes (food bowl + item / target silhouettes) -->
+  <circle cx="88" cy="116" r="34" fill="#1c2233" stroke="#343d58" stroke-width="1.5"/>
+  <circle cx="88" cy="116" r="21" fill="#252d42"/>
+  <rect x="142" y="84" width="52" height="58" rx="10" fill="#1b2030" stroke="#343d58" stroke-width="1.5"/>
+  <!-- Scanning laser line -->
+  <line x1="22" y1="54" x2="218" y2="54" stroke="#f5b841" stroke-width="2" stroke-opacity=".85" class="scan"/>
+  <!-- YOLO bounding boxes (animated pop during Detect, visible in static frame) -->
+  <g class="bbox">
+    <rect x="48" y="76" width="80" height="80" rx="6" fill="#f5b841" fill-opacity=".12" stroke="#f5b841" stroke-width="2"/>
+    <rect x="48" y="58" width="70" height="18" rx="4" fill="#f5b841"/>
+    <text x="83" y="71" text-anchor="middle" class="m" font-size="11.5" font-weight="700" fill="#0d0f15">OBJ 0.98</text>
+    <rect x="137" y="78" width="62" height="70" rx="6" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <rect x="137" y="60" width="56" height="18" rx="4" fill="#34d399"/>
+    <text x="165" y="73" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#062217">OK 0.95</text>
+  </g>
+</g>
+<g transform="translate(678 292)">
+  <rect width="240" height="192" rx="20" fill="#121520" stroke="#c4b5fd" stroke-width="1.6" class="st st3"/>
+  <text x="18" y="30" class="m" font-size="13" font-weight="600" letter-spacing="1" fill="#c4b5fd">03 · RETRIEVE</text>
+  <text x="222" y="30" text-anchor="end" class="m" font-size="12" fill="#9e998f">pgvector</text>
+  <!-- Embedding field -->
+  <rect x="18" y="46" width="204" height="92" rx="12" fill="#0b0d14" stroke="#292d3e"/>
+  <!-- Background corpus dots -->
+  <circle cx="44" cy="70" r="3" fill="#475569"/><circle cx="72" cy="118" r="3" fill="#475569"/>
+  <circle cx="116" cy="64" r="3" fill="#475569"/><circle cx="156" cy="122" r="3" fill="#475569"/>
+  <circle cx="196" cy="112" r="3" fill="#475569"/><circle cx="62" cy="96" r="3" fill="#475569"/>
+  <!-- Retrieval rays -->
+  <g class="rays">
+    <path d="M98 92L144 74M98 92L168 96M98 92L134 116" stroke="#c4b5fd" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <circle cx="144" cy="74" r="6" fill="#c4b5fd"/><circle cx="168" cy="96" r="6" fill="#f5b841"/><circle cx="134" cy="116" r="5" fill="#c4b5fd"/>
+  </g>
+  <!-- Query point -->
+  <circle cx="98" cy="92" r="11" fill="#c4b5fd" fill-opacity=".18" stroke="#c4b5fd" stroke-width="1.5"/>
+  <circle cx="98" cy="92" r="4.5" fill="#f4f1ea"/>
+  <!-- Ranked context bar -->
+  <rect x="18" y="146" width="204" height="28" rx="8" fill="#191d2c" stroke="#2c334a"/>
+  <text x="28" y="164" class="m" font-size="11.5" fill="#c4b5fd">top-3</text>
+  <rect x="76" y="155" width="46" height="10" rx="5" fill="#c4b5fd" class="rk"/>
+  <rect x="128" y="155" width="38" height="10" rx="5" fill="#f5b841" class="rk"/>
+  <rect x="172" y="155" width="36" height="10" rx="5" fill="#34d399" class="rk"/>
+</g>
+<g transform="translate(988 292)">
+  <rect width="228" height="192" rx="20" fill="#121520" stroke="#34d399" stroke-width="1.6" class="st st4"/>
+  <text x="18" y="30" class="m" font-size="13" font-weight="600" letter-spacing="1" fill="#34d399">04 · SHIP</text>
+  <!-- Mini web browser -->
+  <rect x="18" y="48" width="124" height="126" rx="10" fill="#0b0d14" stroke="#2c334a"/>
+  <rect x="18" y="48" width="124" height="22" rx="10" fill="#181c2b"/>
+  <circle cx="30" cy="59" r="3" fill="#fb7185"/><circle cx="40" cy="59" r="3" fill="#f5b841"/><circle cx="50" cy="59" r="3" fill="#34d399"/>
+  <rect x="28" y="80" width="104" height="28" rx="6" fill="#171d2c" stroke="#34d399" stroke-opacity=".5" class="shipcard"/>
+  <text x="80" y="98" text-anchor="middle" class="m" font-size="11.5" font-weight="600" fill="#34d399">200 OK · 42ms</text>
+  <rect x="28" y="118" width="68" height="10" rx="4" fill="#334155"/>
+  <rect x="28" y="136" width="96" height="10" rx="4" fill="#273045"/>
+  <rect x="28" y="154" width="54" height="10" rx="4" fill="#f5b841" fill-opacity=".6"/>
+  <!-- Mini mobile device -->
+  <rect x="152" y="58" width="58" height="116" rx="12" fill="#0b0d14" stroke="#2c334a" stroke-width="1.5"/>
+  <rect x="172" y="65" width="18" height="3.5" rx="2" fill="#334155"/>
+  <rect x="160" y="78" width="42" height="36" rx="6" fill="#171d2c" stroke="#f5b841" stroke-opacity=".55" class="shipcard"/>
+  <circle cx="181" cy="96" r="9" fill="#34d399" fill-opacity=".2" stroke="#34d399" stroke-width="1.6"/>
+  <path d="M177 96l3 3 5-6" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="160" y="124" width="42" height="8" rx="3" fill="#334155"/>
+  <rect x="160" y="138" width="32" height="8" rx="3" fill="#273045"/>
+  <rect x="160" y="152" width="42" height="10" rx="4" fill="#34d399" fill-opacity=".75"/>
+</g>
+<rect x="64" y="545" width="12" height="12" rx="3" fill="#94a3b8"/><text x="84" y="556" class="m" font-size="14.5" fill="#9a98a6">input stream</text><rect x="222.39999999999998" y="545" width="12" height="12" rx="3" fill="#f5b841"/><text x="242.39999999999998" y="556" class="m" font-size="14.5" fill="#9a98a6">yolo / dl</text><rect x="353.2" y="545" width="12" height="12" rx="3" fill="#c4b5fd"/><text x="373.2" y="556" class="m" font-size="14.5" fill="#9a98a6">hybrid rag</text><rect x="493.2" y="545" width="12" height="12" rx="3" fill="#34d399"/><text x="513.2" y="556" class="m" font-size="14.5" fill="#9a98a6">prod deploy</text><line x1="642.4" y1="551" x2="660.4" y2="551" stroke="#f5b841" stroke-width="2" stroke-dasharray="4 3"/><text x="668.4" y="556" class="m" font-size="14.5" fill="#9a98a6">feedback</text>
+
+<rect x="64" y="34" width="472" height="36" rx="18" fill="#f5b841" fill-opacity=".1" stroke="#f5b841" stroke-opacity=".42"/>
+<circle cx="84" cy="52" r="5" fill="#34d399"/>
+<text x="98" y="58" class="m" font-size="17" fill="#f5e2ba">Surabaya, ID · ML &amp; Software Engineering</text>
+<text x="64" y="156" font-size="88" font-weight="700" letter-spacing="-3" fill="#f4f1ea">Achmad <tspan fill="#f5b841">Raihan</tspan></text>
+<text x="64" y="208" font-size="27" font-weight="500" letter-spacing="-.4" fill="#d8d4cb">I build deep learning &amp; computer vision models,</text><text x="64" y="246" font-size="27" font-weight="500" letter-spacing="-.4" fill="#d8d4cb">and the web and mobile systems that ship them.</text>
+
+<text x="1216" y="50" text-anchor="end" class="m" font-size="14" fill="#85838f">Illustration, not live telemetry</text>
+<text x="740" y="88" class="m" font-size="16.5" letter-spacing="1.5" fill="#f5b841">ML-TO-PROD LOOP</text>
+<text class="yr y1 m" x="1216" y="88" text-anchor="end" font-size="16.5" letter-spacing="1.4" fill="#ebe7de">CYCLE 1</text><text class="yr y2 m" x="1216" y="88" text-anchor="end" font-size="16.5" letter-spacing="1.4" fill="#ebe7de">CYCLE 2</text><g transform="translate(740 106)">
+      <rect width="110" height="36" rx="18" fill="#151824" stroke="#f4f1ea" stroke-opacity=".2"/>
+      <text x="55" y="24.5" text-anchor="middle" font-size="17" font-weight="600" fill="#a8a49c">1 Ingest</text>
+      <g class="on p1">
+        <rect width="110" height="36" rx="18" fill="#f5b841"/>
+        <text x="55" y="24.5" text-anchor="middle" font-size="17" font-weight="600" fill="#0e1017">1 Ingest</text>
+      </g>
+    </g><g transform="translate(860 106)">
+      <rect width="110" height="36" rx="18" fill="#151824" stroke="#f4f1ea" stroke-opacity=".2"/>
+      <text x="55" y="24.5" text-anchor="middle" font-size="17" font-weight="600" fill="#a8a49c">2 Detect</text>
+      <g class="on p2">
+        <rect width="110" height="36" rx="18" fill="#f5b841"/>
+        <text x="55" y="24.5" text-anchor="middle" font-size="17" font-weight="600" fill="#0e1017">2 Detect</text>
+      </g>
+    </g><g transform="translate(980 106)">
+      <rect width="130" height="36" rx="18" fill="#151824" stroke="#f4f1ea" stroke-opacity=".2"/>
+      <text x="65" y="24.5" text-anchor="middle" font-size="17" font-weight="600" fill="#a8a49c">3 Retrieve</text>
+      <g class="on p3">
+        <rect width="130" height="36" rx="18" fill="#f5b841"/>
+        <text x="65" y="24.5" text-anchor="middle" font-size="17" font-weight="600" fill="#0e1017">3 Retrieve</text>
+      </g>
+    </g><g transform="translate(1120 106)">
+      <rect width="90" height="36" rx="18" fill="#151824" stroke="#f4f1ea" stroke-opacity=".2"/>
+      <text x="45" y="24.5" text-anchor="middle" font-size="17" font-weight="600" fill="#a8a49c">4 Ship</text>
+      <g class="on p4">
+        <rect width="90" height="36" rx="18" fill="#f5b841"/>
+        <text x="45" y="24.5" text-anchor="middle" font-size="17" font-weight="600" fill="#0e1017">4 Ship</text>
+      </g>
+    </g><g class="cap p1"><text x="740" y="184" font-size="20" fill="#ebe7de">Raw frames, telemetry, and user events</text><text x="740" y="212" font-size="20" fill="#ebe7de">stream in from web and mobile clients.</text></g><g class="cap p2"><text x="740" y="184" font-size="20" fill="#ebe7de">YOLO and deep classifiers detect objects,</text><text x="740" y="212" font-size="20" fill="#ebe7de">fatigue, and anomalies in real time.</text></g><g class="cap p3"><text x="740" y="184" font-size="20" fill="#ebe7de">Hybrid RAG blends pgvector embeddings</text><text x="740" y="212" font-size="20" fill="#ebe7de">with TF-IDF to retrieve grounded context.</text></g><g class="cap p4"><text x="740" y="184" font-size="20" fill="#ebe7de">Django ASGI, Spring Boot, Next.js, and</text><text x="740" y="212" font-size="20" fill="#ebe7de">Expo deliver low-latency results to users.</text></g>
+</g></svg>
