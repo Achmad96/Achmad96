@@ -23,8 +23,8 @@
 
 <h3>Selected Projects</h3>
 <p>
-<a href="https://github.com/Achmad96/jimamet"><img src="assets/profile/repo-jimamet.svg" width="100%" alt="jimamet: Multimodal nutrition platform pairing real-time Ultralytics YOLO food detection with Hybrid RAG (pgvector + TF-IDF) across Django ASGI, Next.js, and Expo. 0 stars."></a>
-<a href="https://github.com/Achmad96/nongki"><img src="assets/profile/repo-nongki.svg" width="51.92%" alt="nongki: Workspace reservation system with PESSIMISTIC_WRITE row locks, Idempotency-Key guards, and RS256 JWT. 0 stars."></a><a href="https://github.com/Achmad96/AeroStride"><img src="assets/profile/repo-AeroStride.svg" width="48.07%" alt="AeroStride: Offline-first GPS tracker with Android foreground services and 5-second atomic SQLite crash recovery. 1 stars."></a>
+<a href="https://github.com/Achmad96/jimamet"><img src="assets/profile/repo-jimamet.svg" width="100%" alt="jimamet: Multimodal nutrition platform pairing real-time Ultralytics YOLO food detection with Hybrid RAG (pgvector + TF-IDF) across Django ASGI, Next.js, and Expo. 1 stars."></a>
+<a href="https://github.com/Achmad96/nongki"><img src="assets/profile/repo-nongki.svg" width="51.92%" alt="nongki: Workspace reservation system with PESSIMISTIC_WRITE row locks, Idempotency-Key guards, and RS256 JWT. 1 stars."></a><a href="https://github.com/Achmad96/AeroStride"><img src="assets/profile/repo-AeroStride.svg" width="48.07%" alt="AeroStride: Offline-first GPS tracker with Android foreground services and 5-second atomic SQLite crash recovery. 1 stars."></a>
 <a href="https://github.com/Achmad96/DRIVER-DROWSINESS-DETECTION-YOLOV11"><img src="assets/profile/repo-DRIVER-DROWSINESS-DETECTION-YOLOV11.svg" width="21.51%" alt="DRIVER-DROWSINESS-DETECTION-YOLOV11: Real-time fatigue, eye-closure, and yawning detection. 1 stars."></a><a href="https://github.com/Achmad96/anomaly-fraud-detection"><img src="assets/profile/repo-anomaly-fraud-detection.svg" width="20.78%" alt="anomaly-fraud-detection: Supervised deep anomaly classifier for fraud detection. 1 stars."></a><a href="https://github.com/Achmad96/synthetic-fraud-detection-dataset"><img src="assets/profile/repo-synthetic-fraud-detection-dataset.svg" width="20.02%" alt="synthetic-fraud-detection-dataset: Synthetic transactional fraud generator via NVIDIA NeMo. 1 stars."></a><a href="https://github.com/Achmad96/industrial_animation_movie_analysis"><img src="assets/profile/repo-industrial_animation_movie_analysis.svg" width="19.24%" alt="industrial_animation_movie_analysis: Indonesian sentiment analysis with IndoBERT + SMOTE. 2 stars."></a><a href="https://github.com/Achmad96/geotera"><img src="assets/profile/repo-geotera.svg" width="18.42%" alt="geotera: On-demand waste dispatch with live Socket.IO tracking. 1 stars."></a>
 </p>
 
@@ -35,6 +35,6 @@
 </p>
 
 <h3>Activity</h3>
-<a href="https://github.com/Achmad96"><img src="assets/profile/activity-snake.svg" width="100%" alt="The past year of GitHub contributions (236 total) drawn as a grid with one square per day, and a snake that eats every active square from faintest to busiest."></a>
+<a href="https://github.com/Achmad96"><img src="assets/profile/activity-snake.svg" width="100%" alt="The past year of GitHub contributions (273 total) drawn as a grid with one square per day, and a snake that eats every active square from faintest to busiest."></a>
 
-<sub>Public repositories (44 total). Numbers as of 2026-12-11, refreshed daily via GitHub Actions. · <a href="https://achmad-portfolio.vercel.app">Portfolio</a></sub>
+<sub>Public repositories (45 total). Numbers as of 2026-12-12, refreshed daily via GitHub Actions. · <a href="https://achmad-portfolio.vercel.app">Portfolio</a></sub>
